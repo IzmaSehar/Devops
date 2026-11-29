@@ -8,4 +8,4 @@ Walkthrough documentation for routing `ignitespace.online` (the custom domain us
 * **SSL/TLS Encryption:** Requested a public ACM certificate for `ignitespace.online` and `*.ignitespace.online` using DNS validation and Route 53 CNAME records
 * **Security Group Isolation:** Chained security groups (`alb-sg`, `nginx-sg`, and `backend-apps-sg`) so public traffic enters through the load balancer and proxy rather than hitting application instances directly
 * **Reverse Proxy & Load Balancing:** Configured Nginx path routing (`/app1/` and `/app2/`) behind target group `tg-nginx-proxy` and load balancer `ignite-alb` with HTTP (80) to HTTPS (443) 301 redirection and Route 53 A Alias records
-* **Verification:** Confirmed HTTP to HTTPS redirection, path-based responses for `/app1/` and `/app2/`, and connection timeouts when requesting the application instances directly by public IP[cite: 67, 68, 69, 70, 71, 72, 73, 74, 77, 78, 79, 80, 81, 82]
+* **Verification:** Confirmed HTTP to HTTPS redirection, path-based responses for `/app1/` and `/app2/`, and connection timeouts when requesting the application instances directly by public IP
