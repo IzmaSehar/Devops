@@ -1,6 +1,6 @@
 # Custom Domain HTTPS & Path-Based Routing on AWS
 
-Walkthrough documentation for routing `ignitespace.online` (the custom domain used in this lab, delegated to Amazon Route 53) through an AWS Certificate Manager (ACM) SSL/TLS certificate, an Application Load Balancer (`ignite-alb`), and an Nginx reverse proxy on EC2 to `/app1/` and `/app2/` while preventing direct public access to application instances[cite: 67, 68, 69, 70, 71, 75, 77, 79, 80, 81, 82].
+Walkthrough documentation for routing `ignitespace.online` (the custom domain used in this lab, delegated to Amazon Route 53) through an AWS Certificate Manager (ACM) SSL/TLS certificate, an Application Load Balancer (`ignite-alb`), and an Nginx reverse proxy on EC2 to `/app1/` and `/app2/` while preventing direct public access to application instances.
 
 ## Architecture Summary
 
